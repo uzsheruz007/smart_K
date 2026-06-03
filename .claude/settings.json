@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"c:\\\\Users\\\\User\\\\Documents\\\\smart_K\\\\backend\"; venv\\\\Scripts\\\\activate; Start-Process powershell -ArgumentList '-NoExit', '-Command', 'cd \"c:\\\\Users\\\\User\\\\Documents\\\\smart_K\\\\backend\"; venv\\\\Scripts\\\\activate; python manage.py runserver')",
+      "PowerShell(Start-Process powershell -ArgumentList '-NoExit', '-Command', 'cd \"c:\\\\Users\\\\User\\\\Documents\\\\smart_K\\\\frontend\"; npm run dev')"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\User\\Documents\\smart_K\\backend\\accounts\\management"
+    ]
+  }
+}
